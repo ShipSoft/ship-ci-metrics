@@ -9,6 +9,8 @@ CI tooling for the SHiP experiment: extract lightweight physics metrics from
 ROOT files, compare them across commits, render validation plots, and
 summarise the results in pull request comments. Extracted from FairShip's
 `.github/scripts/` so all SHiP frameworks can share one implementation.
+The [Physics metrics](https://shipsoft.github.io/Documentation/dev-guide/ci-and-conventions/#physics-metrics)
+section of the developer guide describes how aegir uses it in CI.
 
 ## Commands
 
